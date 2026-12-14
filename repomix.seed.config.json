@@ -8,6 +8,7 @@
     "customPatterns": [
 	  ".gitignore",
       "import-gemini.mjs",
+      "AGENTS.md",
       "project-instructions.md",
       "repomix-agentwiki.md",
       "repomix.config.json",
